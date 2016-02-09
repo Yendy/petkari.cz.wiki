@@ -7,3 +7,5 @@ Přidat se může kdokoli, preferujeme znalost alespoň Drupalu na admin úrovni
 Pro testování se ale hodí kdokoli, kdo dokáže přistupovat systematicky k zadání a je ochoten a schopen se účastnit. Potřeba je pouze výstup, tj. garance, že testování proběhlo.
 
 Začít můžete nahlédnutím do Issues, kde jsou aktuálně zadány a řešeny definované úkoly. Ke každému Issue je přiřazen milník (Milestone), který určuje nejzažší termín vyřešení.
+
+POZOR! Tyto stránky jsou veřejné, nevkládejte tedy obsah, který nechcete publikovat!
