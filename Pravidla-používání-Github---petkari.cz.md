@@ -1,12 +1,9 @@
-Ahoj,
-vítám vás na Githubu :-).
-
-Abychom všichni pochopili, k čemu je to dobré pro nás, sepsal jsem pár stručných bodů.
+Abychom všichni pochopili, k čemu je Github dobrý pro nás, sepsal jsem pár stručných bodů.
 
 1. Github slouží k vývoji aplikace, proto se do něj zadávají konkrétní požadavky a výsledky, které se týkají struktury a obsahu stránek.
 
 2. Github má různé sekce: Code, Issues, Pull requests, Wiki atd. 
-Pro naše účely stačí primárně Issues (problémy, požadavky). To je oblast, kde se budeme dělit o práci a řešit termíny, problémy apod.
+Pro naše účely stačí primárně **Issues **(problémy, požadavky). To je oblast, kde se budeme dělit o práci a řešit termíny, problémy apod.
 Částečně se pohybujeme v sekci Code, kde jsou předpřipravené texty, tam umísťujte obsah. Př.: Když někdo z nás vytvoří text úvodního e-mailu, vloží ho sem, aby ostatní mohli text upravovat nebo připomínkovat.
 Ze sekcí je ještě částečně živé Wiki, tam se budeme muset dohodnout, jak ji dál budeme využívat.
 
